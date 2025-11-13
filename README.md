@@ -1,15 +1,18 @@
 #include <iostream>
-#include <Windows.h>
-#include <string>
+#include <windows.h>
 using namespace std;
 
 int main() {
     setlocale(LC_ALL, "ru");
-    string text;
 
-    cout << "Введите строку: ";
-    getline(cin, text);
+    int n;
+    cout << "Введите число: ";
+    cin >> n;
 
-    cout << "Количество символов: " << text.length() << endl;
+    cout << "Таблица умножения для " << n << ":\n";
+    for (int i = 1; i <= 10; i++) {
+        cout << n << " x " << i << " = " << n * i << endl;
+    }
+
     return 0;
 }
